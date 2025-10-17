@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  <title>Frontend Mentor | Four card feature section</title>
+</head>
+<body class="">
+  <div class="min-h-screen bg-White font-poppins flex flex-col justify-center items-center overflow-hidden">
+    <header>
+      <div class="text-center">
+        <h2 class="text-Grey-400 md:text-3xl">Reliable, efficient delivery</h2>
+        <h2 class="font-bold text-Grey-500 md:text-3xl">Powered by Technology</h2>    
+        <p class="text-Grey-400 max-w-80 md:max-w-[500px] mx-auto">Our Artificial Intelligence powered tools use millions of project data points to ensure that your project is successful</p>
+      </div>
+    </header>
+
+    <main class="">
+      <div class="grid gap-4 max-w-6xl mx-auto md:grid-cols-[1fr_1fr_1fr] justify-center" >
+          <div class=" flex md:place-items-center ">
+            <!-- Supervisor (left, centered vertically) -->
+            <div class="border-Cyan content" >
+              <h1 class="self-start text-Grey-500 font-bold">Supervisor</h1>
+              <p class="self-start text-Grey-400">Monitors activity to identify project roadblocks</p>
+              <img class="mt-5 self-end" src='./images/icon-supervisor.svg' alt="icon-supervisor">
+            </div>
+          </div>
+        <div>
+          <!-- Team Builder (top center) -->
+          <div class="border-Red content" >
+            <h1 class="text-Grey-500 font-bold self-start">Team Builder</h1>
+            
+            <p class="self-start text-Grey-400">Scans our talent network to create the optimal team for your project</p>
+            <img class="mt-5 self-end" src="./images/icon-team-builder.svg" alt="icon-team-builder">
+          </div> 
+          <!-- Karma (bottom center) -->
+          <div class="border-Orange content" >
+            <h1 class="text-Grey-500 font-bold self-start">Karma</h1>
+            <p class="regularly self-start text-Grey-400">Regularly evaluates our talent to ensure quality</p>
+            <img class="mt-5 self-end" src='./images/icon-karma.svg' alt="icon-karma">
+          </div>
+        </div>
+        <div class="flex md:place-items-center ">
+          <!-- Calculator (right, centered vertically) -->
+          <div class="border-Blue content" >
+            <h1 class="text-Grey-500 font-bold self-start">Calculator</h1>
+            <p class="uses self-start text-Grey-400">Uses data from past projects to provide better delivery estimates</p>
+            <img class="mt-5 self-end" src='./images/icon-calculator.svg' alt="icon-calculator">
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
